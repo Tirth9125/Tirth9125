@@ -30,23 +30,36 @@
 | VLSI | RTL Design, CMOS Fundamentals |
 | Tools | EDA Playground, Git, GitHub |
 
-### 🚀 Featured Projects
+<div align="center">
 
-**1. Asynchronous FIFO Design & Verification**
+## 🚀 Featured Projects
+
+</div>
+
+### 1. Asynchronous FIFO — Design & Verification
+
+**Technologies:** Verilog | SystemVerilog | Functional Verification
 
 - Designed and verified an Asynchronous FIFO.
-- Worked with SystemVerilog layered testbench.
-- Practiced verification components and test scenarios.
+- Developed a SystemVerilog layered testbench.
+- Practiced generator, driver, monitor and scoreboard concepts.
+- Verified FIFO read/write operations and test scenarios.
 
-🔗 [View Project](https://github.com/Tirth9125/Design-Verification-of-Asynchronous-FIFO)
+[📂 View Project](https://github.com/Tirth9125/Design-Verification-of-Asynchronous-FIFO)
 
-**2. Synchronous FIFO – RTL to GDSII**
+---
 
-- Implemented a Synchronous FIFO.
-- Explored the RTL-to-GDSII physical design flow.
-- Studied synthesis, floorplanning, placement, CTS and routing.
+### 2. Synchronous FIFO — RTL to GDSII
 
-🔗 [View Project](https://github.com/Tirth9125/Synchronous-FIFO-RTL-to-GDSII-Flow)
+**Technologies:** Verilog | RTL Design | Physical Design Flow
+
+- Designed and implemented a Synchronous FIFO.
+- Explored the complete RTL-to-GDSII flow.
+- Studied synthesis, floorplanning and placement.
+- Worked through CTS, routing and timing analysis.
+
+[📂 View Project](https://github.com/Tirth9125/Synchronous-FIFO-RTL-to-GDSII-Flow)
+
 
 ### 📚 Currently Learning
 
@@ -71,6 +84,23 @@
   <b>Learning Every Day | Building Every Day | Growing in VLSI 🚀</b>
 </p>
 
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tirth-bavaliya-b442662a0/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:bavaliyatirth9125@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
+<p align="center">
+  Open to VLSI Internships and Entry-Level Opportunities
+</p>
 
 
 
