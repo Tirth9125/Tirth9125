@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./Neon%20VLSI%20Engineer%20GitHub%20Banner.png" width="100%" alt="Tirth Bavaliya - VLSI Engineer Banner"/>
+</p>
 <h1 align="center">Hi 👋, I'm Tirth Bavaliya</h1>
 
 <h3 align="center">Aspiring VLSI | ASIC Design & Verification Engineer</h3>
@@ -68,3 +70,8 @@
 <p align="center">
   <b>Learning Every Day | Building Every Day | Growing in VLSI 🚀</b>
 </p>
+
+
+
+
+
