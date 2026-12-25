@@ -22,13 +22,20 @@
 
 ### 🛠️ Technical Skills
 
-| Category | Technologies |
+## 🛠️ Technical Skills
+
+| Category | Skills |
 |---|---|
-| HDL | Verilog, SystemVerilog |
-| Verification | Functional Verification, SV Testbench |
-| Learning | UVM |
-| VLSI | RTL Design, CMOS Fundamentals |
-| Tools | EDA Playground, Git, GitHub |
+| **HDL Languages** | Verilog, SystemVerilog |
+| **Verification** | Functional Verification, Testbench Development, Assertions, Functional Coverage |
+| **UVM** | UVM Basics, Factory, Phases, Sequence & Sequencer |
+| **Digital Design** | FSM, FIFO, Counters, Flip-Flops |
+| **Tools** | EDA Playground, Git, GitHub |
+
+### Currently Learning
+- Advanced SystemVerilog
+- UVM Testbench Architecture
+- Functional Verification Methodology
 
 <div align="center">
 
