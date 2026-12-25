@@ -75,24 +75,26 @@
 - Advanced Verification Concepts
 - Digital Design and RTL Optimization
 
-### 📊 GitHub Statistics
+### 📚 Practice Repositories
+
+**1. [SystemVerilog Practice](https://github.com/Tirth9125/SystemVerilog-Practice)**
+
+- SystemVerilog concepts and coding examples.
+- Arrays, OOP, randomization, constraints and assertions.
+- Hands-on verification practice.
+
+**2. [UVM Practice](https://github.com/Tirth9125/UVM-PRACTICE)**
+
+- UVM fundamentals and practical examples.
+- UVM objects, components, phases and factory registration.
+- Sequence items and sequencer concepts.
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tirth9125&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Tirth9125&show_icons=true&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tirth9125&layout=compact&theme=tokyonight" height="180"/>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tirth9125&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-<p align="center">
-  <b>Learning Every Day | Building Every Day | Growing in VLSI 🚀</b>
-</p>
-
-
----
 
 ## 🤝 Connect With Me
 
